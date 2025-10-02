@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Drill 2: Working on Strings</title>
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <style>
+      body {
+        text-align: center;
+        font-family: monospace, monaco;
+        padding: 20px;
+        background-color: #484166;
+        color: white;
+      }
+      input, button {
+        margin-top: 10px;
+        padding: 8px;
+        display: block;
+      }
+      #output {
+        margin-top: 20px;
+        white-space: pre-wrap;
+        background: #2a263b;
+        padding: 15px;
+        border-radius: 5px;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+
+    <h1>⭐ String Showcase: My Basic Info ⭐</h1>
+
+   <center><label for="name">Name:</label>
+    <input id="name" type="text" />
+
+    <label for="age">Age:</label>
+    <input id="age" type="number" />
+
+    <label for="school">School:</label>
+    <input id="school" type="text" />
+
+    <label for="motto">motto:</label>
+    <input id="motto" type="text" />
+
+    <button id="submit-btn">Generate Message</button>
+
+    <div id="output"></div></center>
+
+    <py-config>
+      [[fetch]]
+      files = ["main.py"]
+    </py-config>
+
+    <script type="py" src="./main.py"></script>
+
+  </body>
+</html>
